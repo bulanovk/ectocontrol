@@ -4,7 +4,8 @@
       "user": {
         "description": "Please enter Ectocontrol Public API Token",
         "data": {
-          "public_token": "Ectocontrol Public API Token"
+          "public_token": "Ectocontrol Public API Token",
+          "ecto_login": "Ectocontrol Login"
         }
       }
     },

@@ -34,3 +34,4 @@ If you have any issues with this you need to open an issue here:
 """
 
 CONF_PUBLIC_TOKEN = "public_token"
+CONF_LOGIN = "ecto_login"

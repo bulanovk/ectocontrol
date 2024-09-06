@@ -9,6 +9,8 @@ from homeassistant.helpers import selector
 
 from custom_components.ectocontrol import DOMAIN, CONF_PUBLIC_TOKEN
 
+from ectocontrol import CONF_LOGIN
+
 _LOGGER = logging.getLogger(__name__)
 
 
@@ -37,6 +39,9 @@ class ConfigFlow(config_entries.ConfigFlow, domain=DOMAIN):
                     vol.Optional(CONF_PUBLIC_TOKEN): selector.TextSelector(
                         selector.TextSelectorConfig(type=selector.TextSelectorType.TEXT)
                     ),
+                    vol.Optional(CONF_LOGIN): selector.TextSelector(
+                        selector.TextSelectorConfig(type=selector.TextSelectorType.TEXT)
+                    )
                 }
             ),
             errors=_errors,
